@@ -24,6 +24,14 @@
    "sha256": "911ae3381b3efaf60344a8c82ea0d908ec7bb38f7a10d32b57c4c87f0e153e3b",
    "stored": true
   },
+  "bus_od/202611.zip": {
+   "api": "PV/ODBus",
+   "bytes": 49011642,
+   "downloaded_sgt": "2026-12-10T18:27+08:00",
+   "month": "2026-11",
+   "sha256": "60dd8a0874a3cf4868374d2fcf6f965de7f4198b9b32899db10091b8494d0bd7",
+   "stored": true
+  },
   "bus_stop/202608.zip": {
    "api": "PV/Bus",
    "bytes": 1806376,
@@ -46,6 +54,14 @@
    "downloaded_sgt": "2026-11-17T19:43+08:00",
    "month": "2026-10",
    "sha256": "2a1baf567f1a0fa713535567e51c646a77b5981b49acf3cb6a369637d3d63368",
+   "stored": true
+  },
+  "bus_stop/202611.zip": {
+   "api": "PV/Bus",
+   "bytes": 1796543,
+   "downloaded_sgt": "2026-12-10T18:27+08:00",
+   "month": "2026-11",
+   "sha256": "e5e7e30a86b7142dd4d898acb7a71b9d13f156582f51aacc87e69f05b054062c",
    "stored": true
   },
   "train_od/202608.zip": {
@@ -72,6 +88,14 @@
    "sha256": "16979e1f151043e5adfe9424610d1110389380a5ecd531ac8ebac22eee56cc4a",
    "stored": true
   },
+  "train_od/202611.zip": {
+   "api": "PV/ODTrain",
+   "bytes": 6557171,
+   "downloaded_sgt": "2026-12-10T18:27+08:00",
+   "month": "2026-11",
+   "sha256": "3f658a994b1b5a836da19f51f0e572d3856f58de1af4ebf5b491872974e9c37a",
+   "stored": true
+  },
   "train_station/202608.zip": {
    "api": "PV/Train",
    "bytes": 73163,
@@ -95,8 +119,16 @@
    "month": "2026-10",
    "sha256": "daca4e7db49f093d8f2ddf463487d2c0252e8686a7b81a4b2ae4c75dc6b0499c",
    "stored": true
+  },
+  "train_station/202611.zip": {
+   "api": "PV/Train",
+   "bytes": 73024,
+   "downloaded_sgt": "2026-12-10T18:27+08:00",
+   "month": "2026-11",
+   "sha256": "d8c05f1343e5be2d02bdcfd6e00a106389fa58728685a76ea7da2f954b1ff9a0",
+   "stored": true
   }
  },
  "note": "Original LTA DataMall passenger-volume zips, one per dataset per month",
- "updated_sgt": "2026-12-09T14:47+08:00"
+ "updated_sgt": "2026-12-10T18:27+08:00"
 }
