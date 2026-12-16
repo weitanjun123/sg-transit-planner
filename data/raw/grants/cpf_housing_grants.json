@@ -763,6 +763,55 @@
 "housing_grant_scheme": "Proximity Housing Grant",
 "type_of_grant": "na",
 "no_of_hh": "10399"
+},
+{
+"_id": 110,
+"financial_year": "2025",
+"housing_grant_scheme": "CPF Housing Grant",
+"type_of_grant": "Family Grant (living near parents/married child)",
+"no_of_hh": "0"
+},
+{
+"_id": 111,
+"financial_year": "2025",
+"housing_grant_scheme": "CPF Housing Grant",
+"type_of_grant": "Family Grant",
+"no_of_hh": "4435"
+},
+{
+"_id": 112,
+"financial_year": "2025",
+"housing_grant_scheme": "CPF Housing Grant",
+"type_of_grant": "Singles Grant",
+"no_of_hh": "4182"
+},
+{
+"_id": 113,
+"financial_year": "2025",
+"housing_grant_scheme": "CPF Housing Grant",
+"type_of_grant": "Singles Grant (living with parents)",
+"no_of_hh": "0"
+},
+{
+"_id": 114,
+"financial_year": "2025",
+"housing_grant_scheme": "CPF Housing Grant",
+"type_of_grant": "Joint Singles Grant",
+"no_of_hh": "56"
+},
+{
+"_id": 115,
+"financial_year": "2025",
+"housing_grant_scheme": "Additional CPF Housing Grant and Enhanced CPF Housing Grant",
+"type_of_grant": "na",
+"no_of_hh": "16665"
+},
+{
+"_id": 116,
+"financial_year": "2025",
+"housing_grant_scheme": "Proximity Housing Grant",
+"type_of_grant": "na",
+"no_of_hh": "8755"
 }
 ]
 }
